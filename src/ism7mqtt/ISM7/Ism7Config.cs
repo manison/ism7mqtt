@@ -26,6 +26,10 @@ namespace ism7mqtt
             _deviceTemplates = LoadDeviceTemplates();
             _converterTemplates = LoadConverterTemplates();
             _parameterTemplates = LoadParameterTemplates();
+            foreach (var parameter in _parameterTemplates)
+            {
+                parameter.Name = localizer[parameter.Name];
+            }
             if (File.Exists(filename))
             {
                 _config = JsonSerializer.Deserialize(File.ReadAllText(filename), JsonContext.Default.ConfigRoot);
