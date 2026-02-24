@@ -1,0 +1,45 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <TrimMode>partial</TrimMode>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="..\ism7mqtt\ISM7\Ism7Localizer.cs" Link="Ism7Localizer.cs" />
+    <Compile Include="..\ism7mqtt\ISM7\Xml\ListParameterDescriptor.cs" Link="ListParameterDescriptor.cs" />
+    <Compile Include="..\ism7mqtt\ISM7\Xml\NumericParameterDescriptor.cs" Link="NumericParameterDescriptor.cs" />
+    <Compile Include="..\ism7mqtt\ISM7\Xml\OtherParameterDescriptor.cs" Link="OtherParameterDescriptor.cs" />
+    <Compile Include="..\ism7mqtt\ISM7\Xml\ParameterDescriptor.cs" Link="ParameterDescriptor.cs" />
+    <Compile Include="..\ism7mqtt\ISM7\Xml\ParameterTemplateConfig.cs" Link="ParameterTemplateConfig.cs" />
+    <Compile Include="..\ism7mqtt\ISM7\Xml\TextParameterDescriptor.cs" Link="TextParameterDescriptor.cs" />
+    <Compile Include="..\ism7mqtt\Resources.Designer.cs" Link="Resources.Designer.cs">
+      <DesignTime>True</DesignTime>
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="..\ism7mqtt\ISM7\Config\ParameterConfig.cs" Link="ParameterConfig.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="..\ism7mqtt\Resources\Dictionary.xml" Link="Resources\dictionary.xml" />
+    <Content Include="..\ism7mqtt\Resources\ParameterTemplates.xml" Link="Resources\parametertemplates.xml" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="..\ism7mqtt\Resources.resx" Link="Resources.resx">
+      <CustomToolNamespace>.</CustomToolNamespace>
+    </EmbeddedResource>
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Update="..\ism7mqtt\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <LogicalName>ism7mqtt.Resources.resources</LogicalName>
+    </EmbeddedResource>
+  </ItemGroup>
+
+</Project>

@@ -1,7 +1,7 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-# Visual Studio Version 17
-VisualStudioVersion = 17.3.32901.215
+# Visual Studio Version 18
+VisualStudioVersion = 18.3.11520.95 d18.3
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ism7mqtt", "src\ism7mqtt\ism7mqtt.csproj", "{B7E33C2D-9BC2-4864-BC11-917C33EA0874}"
 EndProject
@@ -10,6 +10,8 @@ EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ism7config", "src\ism7config\ism7config.csproj", "{D5848B3A-B1BB-4A46-BF78-B994343B67C8}"
 EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ism7ssl", "src\ism7ssl\ism7ssl.csproj", "{EF9C061A-CD3E-477A-BC3D-E22BBAD8DA6A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ism7comment", "src\ism7comment\ism7comment.csproj", "{A41A2479-E4C6-5949-A9B0-47F724DBE19A}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -33,6 +35,10 @@ Global
 		{EF9C061A-CD3E-477A-BC3D-E22BBAD8DA6A}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{EF9C061A-CD3E-477A-BC3D-E22BBAD8DA6A}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{EF9C061A-CD3E-477A-BC3D-E22BBAD8DA6A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A41A2479-E4C6-5949-A9B0-47F724DBE19A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A41A2479-E4C6-5949-A9B0-47F724DBE19A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A41A2479-E4C6-5949-A9B0-47F724DBE19A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A41A2479-E4C6-5949-A9B0-47F724DBE19A}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
