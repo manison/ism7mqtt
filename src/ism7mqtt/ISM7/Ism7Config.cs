@@ -33,7 +33,8 @@ namespace ism7mqtt
             }
             if (File.Exists(filename))
             {
-                _config = JsonSerializer.Deserialize(File.ReadAllText(filename), JsonContext.Default.ConfigRoot);
+                var jsonContext = new JsonContext(new JsonSerializerOptions() { ReadCommentHandling = JsonCommentHandling.Skip });
+                _config = JsonSerializer.Deserialize(File.ReadAllText(filename), jsonContext.ConfigRoot);
             }
             _devices = new Dictionary<byte, List<RunningDevice>>();
         }
